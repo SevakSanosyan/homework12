@@ -1,13 +1,17 @@
 
 
-.navHolder{background-color: #fff;
-    position: sticky;
-    top: 0;
-    z-index: 99;
-    font-weight: 600;
-    letter-spacing: 1px;
-    font-size: 14px;
+.navHolder {
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 99;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 14px;
 }
+
 
 
 .logo {

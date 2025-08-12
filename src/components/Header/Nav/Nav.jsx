@@ -1,8 +1,7 @@
 import './Nav.css';
 import '../../../index.css'
-import { Button } from '../Button/Button.jsx';
-import navLinks from '../../../DataBases/nav';
-export function Nav() {
+import { Button } from '../Button/Button.jsx'
+export function Nav({navLinks}) {
   return (
     <div className='navHolder'>
     <nav className='container'>

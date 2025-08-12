@@ -2,10 +2,10 @@ import './Header.css';
 import { Nav } from './Nav/Nav';
 
 import { Headerinfo } from './HeaderInfo/Headerinfo';
-function Header() {
+function Header({navLinks, arajin, scrollRef}) {
   return (
-    <header>
-      <Nav />
+    <header ref={arajin}>
+      <Nav navLinks={navLinks}/>
       <Headerinfo />
     </header>
   );
